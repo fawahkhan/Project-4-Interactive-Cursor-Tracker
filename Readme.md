@@ -1,23 +1,31 @@
-# Interactive Cursor Tracker Project
+# Interactive Cursor Tracking Project
 
-## 📋 Project Overview
+## About This Project
 
-This is a beginner-friendly learning project that demonstrates DOM manipulation and event handling in JavaScript. The project features an interactive red square that responds to mouse movements on the screen. When you hover over the square, it changes color, and it follows your cursor position in real-time across the entire viewport. This project is an excellent introduction to understanding how JavaScript can interact with HTML elements and respond to user inputs.
-
----
-
-## 🎯 Project Description
-
-The application creates an interactive visual experience where a 200x200 pixel red square on a black background becomes responsive to mouse movements. The square has two primary behaviors:
-
-1. **Hover Effect**: The square changes from red to yellow when the mouse enters its area and returns to red when the mouse leaves.
-2. **Cursor Tracking**: The square follows your cursor position across the screen in real-time, with smooth cubic-bezier transitions making the movement appear fluid and polished.
-
-This project is designed to help learners understand the relationship between user events, coordinate systems, and DOM styling in modern web development.
+I built a small page where a 200×200 red square follows my mouse around the screen. When I hover over the square, it turns yellow; when I move away, it goes back to red. This was a quick practice project to get more comfortable with DOM events, positions, and a bit of animation.
 
 ---
 
-## 💡 Concepts & Technologies Used
+## What It Does (in short)
+
+- Follows the cursor using the window's `mousemove` event
+- Changes color on `mouseover` and `mouseout`
+- Moves smoothly thanks to a CSS transition with a cubic‑bezier timing function
+- Stays positioned using `position: absolute` on a full‑viewport layout
+
+---
+
+## What I Practiced / Figured Out
+
+- Selecting elements with `document.querySelector()` and updating styles via JS
+- Reading mouse coordinates from the event (`clientX`, `clientY`) and mapping them to `top`/`left`
+- Why absolute positioning is needed for setting `top`/`left` directly
+- Using transitions to make movement feel less janky
+- Updating element text with `textContent` to reflect the current state
+
+---
+
+## Concepts I Used
 
 ### JavaScript Concepts
 
@@ -95,7 +103,7 @@ window.addEventListener("mousemove", function(dets){
 
 ## 📚 Learning Outcomes
 
-This project teaches you:
+This project teaches:
 
 - How to select and manipulate DOM elements with JavaScript
 - How to listen and respond to user events
@@ -106,20 +114,8 @@ This project teaches you:
 
 ---
 
-## 🎓 Perfect For
-
-- Beginners learning JavaScript fundamentals
-- Understanding event-driven programming
-- Learning DOM manipulation basics
-- Practicing CSS positioning and animations
-- Building confidence with interactive web development
-
----
-
 ## 💬 Code Comments
 
 The JavaScript file includes helpful comments in multiple languages to explain the logic, making it great for learning and understanding each step of the implementation.
 
 ---
-
-**Happy Learning! 🎉**
